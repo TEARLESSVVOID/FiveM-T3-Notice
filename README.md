@@ -74,4 +74,4 @@ exports['T3-Notice']:SetQueueMax('global', 5)
 
 ## License
 
-All rights reserved. © TEARLESSVVOID
+All rights reserved. © Tsinghua University
